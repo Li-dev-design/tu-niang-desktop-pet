@@ -4,56 +4,113 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self';">
-  <title>兔娘桌宠</title>
+  <title>SAS 反恐精英桌宠</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main class="pet-window">
     <header class="topbar">
-      <span class="brand">♡ 兔娘</span>
+      <span class="brand"><span class="brand-mark">✦</span> SAS / CT UNIT</span>
       <div class="window-actions">
         <button id="settingsBtn" title="设置">⚙</button>
-        <button id="hideBtn" title="隐藏">—</button>
+        <button id="hideBtn" title="隐藏到托盘">—</button>
         <button id="quitBtn" title="退出">×</button>
       </div>
     </header>
 
-    <section class="stage" id="stage" aria-label="兔娘角色">
-      <div class="sparkle s1">✦</div><div class="sparkle s2">✧</div>
-      <div class="bunny">
-        <div class="ear ear-left"><i></i></div>
-        <div class="ear ear-right"><i></i></div>
-        <div class="hair-back"></div>
-        <div class="body">
-          <div class="collar"></div>
-          <div class="ribbon"></div>
-        </div>
-        <div class="head">
-          <div class="hair-cap"></div>
-          <div class="bang bang-left"></div><div class="bang bang-right"></div>
-          <div class="eye eye-left"><i></i></div><div class="eye eye-right"><i></i></div>
-          <div class="blush blush-left"></div><div class="blush blush-right"></div>
-          <div class="mouth"></div>
-        </div>
+    <section class="stage" id="stage" aria-label="SAS 反恐精英角色">
+      <div class="hud hud-left"><span>COUNTER-TERRORIST</span><b>UNIT 01</b></div>
+      <div class="hud hud-right"><span class="status-dot"></span><b>READY</b></div>
+      <div class="spark spark-one">✦</div><div class="spark spark-two">＋</div>
+      <div class="operator-wrap" id="operator">
+        <svg class="operator" viewBox="0 0 240 330" role="img" aria-label="原创卡通风格 SAS 反恐精英角色">
+          <defs>
+            <linearGradient id="uniform" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#58645a"/><stop offset="1" stop-color="#303b35"/></linearGradient>
+            <linearGradient id="helmet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#69766a"/><stop offset="1" stop-color="#39443d"/></linearGradient>
+            <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e8c5a6"/><stop offset="1" stop-color="#bd9278"/></linearGradient>
+          </defs>
+          <!-- 背部装备与身体 -->
+          <path d="M62 166 Q45 181 39 224 L28 291 Q30 307 50 309 L190 309 Q210 306 211 290 L199 222 Q194 181 176 166Z" fill="url(#uniform)" stroke="#202a25" stroke-width="4"/>
+          <path d="M71 181 L49 222 L62 286 L91 281 L100 201Z" fill="#687365" stroke="#29342d" stroke-width="3"/>
+          <path d="M169 181 L191 222 L178 286 L149 281 L140 201Z" fill="#687365" stroke="#29342d" stroke-width="3"/>
+          <path d="M86 177 L120 197 L154 177 L169 294 L71 294Z" fill="#4b584e" stroke="#263129" stroke-width="4"/>
+          <path d="M96 190 L120 207 L144 190 L137 278 L103 278Z" fill="#3a463e"/>
+          <!-- 肩部护具 -->
+          <path d="M47 190 Q58 172 82 180 L91 213 L63 227 Q46 219 47 190Z" fill="#78816b" stroke="#263129" stroke-width="4"/>
+          <path d="M193 190 Q182 172 158 180 L149 213 L177 227 Q194 219 193 190Z" fill="#78816b" stroke="#263129" stroke-width="4"/>
+          <!-- 胸挂与弹匣袋 -->
+          <path d="M79 207 L161 207 L168 253 L72 253Z" fill="#303b34" stroke="#1e2922" stroke-width="3"/>
+          <g fill="#7b8069" stroke="#252f28" stroke-width="2">
+            <rect x="82" y="211" width="21" height="38" rx="4"/><rect x="109" y="211" width="22" height="38" rx="4"/><rect x="137" y="211" width="21" height="38" rx="4"/>
+          </g>
+          <g stroke="#a2a58b" stroke-width="2" opacity=".65"><path d="M87 220h11M114 220h12M142 220h11"/></g>
+          <rect x="105" y="257" width="30" height="23" rx="4" fill="#252f29" stroke="#87907a" stroke-width="2"/>
+          <path d="M120 260v17M109 268h22" stroke="#b6b89e" stroke-width="2"/>
+          <!-- 手臂 -->
+          <path d="M50 220 Q35 240 43 273 L60 286 Q75 281 72 265 L69 230Z" fill="#4b584e" stroke="#263129" stroke-width="4"/>
+          <path d="M190 220 Q205 240 197 273 L180 286 Q165 281 168 265 L171 230Z" fill="#4b584e" stroke="#263129" stroke-width="4"/>
+          <path d="M43 269 Q54 261 69 272 L73 293 Q59 306 43 293Z" fill="#303a34" stroke="#202a24" stroke-width="3"/>
+          <path d="M197 269 Q186 261 171 272 L167 293 Q181 306 197 293Z" fill="#303a34" stroke="#202a24" stroke-width="3"/>
+          <!-- 脖颈 -->
+          <path d="M101 151 L139 151 L143 183 Q120 201 97 183Z" fill="url(#skin)" stroke="#815f50" stroke-width="2"/>
+          <!-- 头部 -->
+          <path d="M78 86 Q82 42 120 42 Q158 42 162 86 L155 144 Q146 170 120 171 Q94 170 85 144Z" fill="url(#skin)" stroke="#76594a" stroke-width="3"/>
+          <!-- 头套/面部遮挡 -->
+          <path d="M79 111 Q120 99 161 111 L157 145 Q146 169 120 170 Q94 169 83 145Z" fill="#35433b" opacity=".96"/>
+          <path d="M84 116 Q120 107 156 116 L151 139 Q120 151 89 139Z" fill="#657065"/>
+          <path d="M96 126h15M129 126h15" stroke="#1d2823" stroke-width="5" stroke-linecap="round"/>
+          <path d="M114 143h12" stroke="#a8b09d" stroke-width="2" opacity=".7"/>
+          <!-- 头盔 -->
+          <path d="M68 96 Q63 33 120 25 Q177 33 172 96 L160 111 Q120 96 80 111Z" fill="url(#helmet)" stroke="#263129" stroke-width="5"/>
+          <path d="M73 82 Q120 62 167 82 L172 96 Q120 83 68 99Z" fill="#87907a" stroke="#303a32" stroke-width="3"/>
+          <path d="M92 43 Q120 31 148 43" fill="none" stroke="#a2a991" stroke-width="4" opacity=".65"/>
+          <rect x="112" y="28" width="16" height="9" rx="3" fill="#252f29"/>
+          <!-- 护目镜 -->
+          <path d="M83 92 Q120 82 157 92 L153 111 Q120 103 87 111Z" fill="#202b2b" stroke="#a3aa99" stroke-width="3"/>
+          <path d="M91 96 Q106 91 115 94 L114 104 Q101 102 91 105Z" fill="#a8c0b6" opacity=".65"/>
+          <path d="M126 94 Q140 91 150 96 L149 105 Q137 102 126 104Z" fill="#a8c0b6" opacity=".65"/>
+          <!-- 耳机 -->
+          <path d="M72 88 Q60 90 64 119 L79 124 L84 105Z" fill="#303b34" stroke="#202a24" stroke-width="3"/>
+          <path d="M168 88 Q180 90 176 119 L161 124 L156 105Z" fill="#303b34" stroke="#202a24" stroke-width="3"/>
+          <path d="M167 120 Q160 136 145 138" fill="none" stroke="#202a24" stroke-width="4"/>
+          <circle cx="142" cy="139" r="4" fill="#b6bda8"/>
+          <!-- 腿部轮廓 -->
+          <path d="M82 292 L115 292 L111 326 L76 326Z" fill="#3d493f" stroke="#202a24" stroke-width="3"/>
+          <path d="M125 292 L158 292 L164 326 L129 326Z" fill="#3d493f" stroke="#202a24" stroke-width="3"/>
+          <path d="M72 318 L112 318 L115 330 L68 330Z M126 318 L168 318 L172 330 L125 330Z" fill="#222c26"/>
+          <path d="M80 305h28M132 305h25" stroke="#8b927b" stroke-width="3" opacity=".65"/>
+          <!-- 识别臂章 -->
+          <path d="M51 198 L75 190 L83 211 L60 220Z" fill="#25352d" stroke="#a2a991" stroke-width="2"/>
+          <text x="66" y="207" text-anchor="middle" font-size="8" font-weight="bold" fill="#d5d8c8">SAS</text>
+        </svg>
       </div>
-      <div class="shadow"></div>
-      <div class="hello" id="bubble">今天也要元气满满哦！</div>
+      <div class="ground-shadow"></div>
+      <div class="speech" id="bubble">区域安全。等待指令。</div>
+      <div class="unit-label"><span class="unit-dot"></span> SAS OPERATIVE <i>•</i> CT</div>
     </section>
 
     <section class="chat-panel" id="chatPanel">
-      <div class="chat-log" id="chatLog"><p class="message bot">主人你好！我是兔娘～点击我可以互动，也可以和我聊天哦。</p></div>
+      <div class="panel-heading">通讯频道 <span>SECURE COMMS</span></div>
+      <div class="chat-log" id="chatLog"><p class="message bot">指挥官，我已就位。需要我做什么？</p></div>
       <form id="chatForm">
-        <input id="chatInput" maxlength="160" autocomplete="off" placeholder="和兔娘说点什么…" />
+        <input id="chatInput" maxlength="160" autocomplete="off" placeholder="输入指令…" />
         <button type="submit">发送</button>
       </form>
     </section>
-    <footer><button id="chatToggle">💬 聊聊天</button><button id="danceBtn">✨ 摸摸头</button></footer>
+    <footer class="toolbar"><button id="chatToggle">▣ 通讯</button><button id="danceBtn">✦ 检查装备</button></footer>
 
     <section class="settings" id="settings">
-      <div class="settings-title">兔娘设置 <button id="closeSettings">×</button></div>
-      <label><input type="checkbox" id="startupToggle"> 开机时自动启动</label>
-      <p>兔娘会常驻桌面。关闭窗口会将她收进系统托盘。</p>
-      <button id="doneSettings">完成</button>
+      <div class="settings-title">桌宠设置 <button id="closeSettings">×</button></div>
+      <label class="startup-row"><input type="checkbox" id="startupToggle"> Windows 开机时自动启动</label>
+      <div class="setting-group">
+        <div class="setting-heading">界面透明度 <span>可分别调整</span></div>
+        <label class="range-row"><span>角色</span><input type="range" id="characterOpacity" min="15" max="100" value="100"><output id="characterOpacityValue">100%</output></label>
+        <label class="range-row"><span>聊天框</span><input type="range" id="chatOpacity" min="15" max="100" value="94"><output id="chatOpacityValue">94%</output></label>
+        <label class="range-row"><span>设置面板</span><input type="range" id="settingsOpacity" min="15" max="100" value="98"><output id="settingsOpacityValue">98%</output></label>
+        <label class="range-row"><span>窗口底色</span><input type="range" id="windowOpacity" min="0" max="100" value="12"><output id="windowOpacityValue">12%</output></label>
+      </div>
+      <p>拖动顶部栏或角色周围的空白区域可移动桌宠。角色是原创卡通化 SAS 风格形象，并非游戏内模型。</p>
+      <button id="doneSettings" class="done-button">完成</button>
     </section>
   </main>
   <script src="renderer.js"></script>
