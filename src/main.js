@@ -7,10 +7,10 @@ let quitting = false;
 
 function createWindow() {
   win = new BrowserWindow({
-    width: 300,
-    height: 390,
-    minWidth: 240,
-    minHeight: 300,
+    width: 310,
+    height: 430,
+    minWidth: 270,
+    minHeight: 350,
     frame: false,
     transparent: true,
     resizable: true,
@@ -36,15 +36,14 @@ function createWindow() {
 }
 
 function createTray() {
-  const image = nativeImage.createEmpty();
-  tray = new Tray(image);
-  tray.setToolTip('兔娘桌宠');
+  tray = new Tray(nativeImage.createEmpty());
+  tray.setToolTip('SAS 反恐精英桌宠');
   tray.setContextMenu(Menu.buildFromTemplate([
-    { label: '显示兔娘', click: () => { if (win) { win.show(); win.focus(); } } },
+    { label: '显示 SAS 桌宠', click: () => { if (win) { win.show(); win.focus(); } } },
     { label: '开机启动', type: 'checkbox', checked: app.getLoginItemSettings().openAtLogin,
       click: (item) => app.setLoginItemSettings({ openAtLogin: item.checked }) },
     { type: 'separator' },
-    { label: '退出兔娘', click: () => { quitting = true; app.quit(); } }
+    { label: '退出桌宠', click: () => { quitting = true; app.quit(); } }
   ]));
   tray.on('double-click', () => { if (win) { win.show(); win.focus(); } });
 }
@@ -68,4 +67,4 @@ app.on('activate', () => {
   if (BrowserWindow.getAllWindows().length === 0) createWindow();
   else if (win) { win.show(); win.focus(); }
 });
-app.on('window-all-closed', (event) => { /* keep tray app alive on Windows */ });
+app.on('window-all-closed', () => { /* keep tray app alive on Windows */ });
