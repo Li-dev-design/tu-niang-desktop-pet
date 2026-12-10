@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self';">
+  <title>兔娘桌宠</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="pet-window">
+    <header class="topbar">
+      <span class="brand">♡ 兔娘</span>
+      <div class="window-actions">
+        <button id="settingsBtn" title="设置">⚙</button>
+        <button id="hideBtn" title="隐藏">—</button>
+        <button id="quitBtn" title="退出">×</button>
+      </div>
+    </header>
+
+    <section class="stage" id="stage" aria-label="兔娘角色">
+      <div class="sparkle s1">✦</div><div class="sparkle s2">✧</div>
+      <div class="bunny">
+        <div class="ear ear-left"><i></i></div>
+        <div class="ear ear-right"><i></i></div>
+        <div class="hair-back"></div>
+        <div class="body">
+          <div class="collar"></div>
+          <div class="ribbon"></div>
+        </div>
+        <div class="head">
+          <div class="hair-cap"></div>
+          <div class="bang bang-left"></div><div class="bang bang-right"></div>
+          <div class="eye eye-left"><i></i></div><div class="eye eye-right"><i></i></div>
+          <div class="blush blush-left"></div><div class="blush blush-right"></div>
+          <div class="mouth"></div>
+        </div>
+      </div>
+      <div class="shadow"></div>
+      <div class="hello" id="bubble">今天也要元气满满哦！</div>
+    </section>
+
+    <section class="chat-panel" id="chatPanel">
+      <div class="chat-log" id="chatLog"><p class="message bot">主人你好！我是兔娘～点击我可以互动，也可以和我聊天哦。</p></div>
+      <form id="chatForm">
+        <input id="chatInput" maxlength="160" autocomplete="off" placeholder="和兔娘说点什么…" />
+        <button type="submit">发送</button>
+      </form>
+    </section>
+    <footer><button id="chatToggle">💬 聊聊天</button><button id="danceBtn">✨ 摸摸头</button></footer>
+
+    <section class="settings" id="settings">
+      <div class="settings-title">兔娘设置 <button id="closeSettings">×</button></div>
+      <label><input type="checkbox" id="startupToggle"> 开机时自动启动</label>
+      <p>兔娘会常驻桌面。关闭窗口会将她收进系统托盘。</p>
+      <button id="doneSettings">完成</button>
+    </section>
+  </main>
+  <script src="renderer.js"></script>
+</body>
+</html>
